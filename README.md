@@ -24,6 +24,7 @@ This is a **learning-in-public lab notebook**, not a claim of production experie
 | Lab | Topic | Skills practiced | Status |
 | --- | --- | --- | --- |
 | [01](labs/01-user-identity-and-sudo/README.md) | User identity, groups, and `sudo` | Inspecting identity and testing privileged commands | Initial experiment complete |
+| [02](labs/02-filesystem-navigation-and-basic-commands/README.md) | Navigation, files, hidden entries, and command help | `whoami`, `pwd`, `ls`, `touch`, `cat`; studied `passwd` and `help` | Screenshot-backed experiment complete; follow-ups planned |
 
 For the next subjects I plan to explore, see [the roadmap](docs/roadmap.md). For dated reflections, see [the learning log](docs/learning-log.md).
 
@@ -49,12 +50,15 @@ linux-systems-lab/
 ├── .gitignore
 ├── assets/
 │   └── screenshots/
-│       └── 01-sudo-root-listing.png
+│       ├── 01-sudo-root-listing.png
+│       └── 02-filesystem-basic-commands.png
 ├── docs/
 │   ├── learning-log.md
 │   └── roadmap.md
 └── labs/
     ├── 01-user-identity-and-sudo/
+    │   └── README.md
+    ├── 02-filesystem-navigation-and-basic-commands/
     │   └── README.md
     └── _template/
         └── README.md
@@ -76,4 +80,4 @@ linux-systems-lab/
 
 ---
 
-**Current focus:** Linux identities, privilege boundaries, and practical administration fundamentals.
+**Current focus:** Linux identities, filesystem navigation, file metadata, and shell documentation.

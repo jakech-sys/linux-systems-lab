@@ -3,6 +3,8 @@
 This is a plan, not a list of completed skills. Each topic will become a hands-on lab only after I execute and document experiments.
 
 - [x] Inspect my account and run an authorized command through `sudo` (initial experiment)
+- [x] Navigate and inspect my home directory with `pwd`, `ls`, `touch`, and `cat` (initial experiment)
+- [ ] Verify file metadata, compare short/long options, and explore built-in help
 - [ ] Explore `sudo -l`, non-privileged access, and user identity
 - [ ] Users, groups, ownership, permissions, and ACLs
 - [ ] Filesystem hierarchy, links, mounts, and disk usage
