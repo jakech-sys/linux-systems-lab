@@ -1,0 +1,23 @@
+# VMware virtual machines and installation media
+*.vmdk
+*.vmx
+*.vmem
+*.vmsn
+*.vmsd
+*.nvram
+*.iso
+
+# Private credentials and installer configuration
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+anaconda-ks.cfg
+
+# Local operating-system/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
